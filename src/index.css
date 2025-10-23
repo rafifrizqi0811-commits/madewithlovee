@@ -1,0 +1,1 @@
+@tailwind base;@tailwind components;@tailwind utilities;html,body,#root{height:100%;}.slider-viewport{width:100vw;height:100vh;overflow:hidden;position:relative;}.slider-track{height:100%;display:flex;transition:transform .5s ease;}.slide{width:100vw;height:100vh;flex:0 0 100vw;}.fab-audio{position:fixed;left:16px;bottom:16px;z-index:60;}
